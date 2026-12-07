@@ -155,12 +155,15 @@ Asuntos: «Tu guía de cuatro hojas» · «Aquí tienes la guía, {{first_name}}
 **Email 2 · historia (día 2)**
 Asuntos: «La tarde que recuperé» · «Una reserva, tres días» · «Lo que cambió en un jueves»
 
-> Hace unos meses una miembro nos pidió una experiencia para su equipo. Tenía tres pestañas
-> abiertas y ninguna decisión. Lo resolvimos en una conversación. Su jueves cambió.
-> La lección: delegar una sola gestión devuelve más tiempo del que parece.
+> Imagina un jueves cualquiera. Tienes tres pestañas abiertas para organizar una escapada
+> y ninguna decisión tomada. Con Secret Key envías un mensaje, y por la tarde la
+> reserva ya está resuelta. Tu jueves recupera dos horas.
+> La idea: delegar una sola gestión devuelve más tiempo del que parece.
 > Mañana te cuento cómo se entra al Círculo.
 
-`[Sustituir por un caso real y verificado antes de enviar]`
+Esto es un escenario ilustrativo y el correo lo indica con la palabra «imagina». Se
+sustituye por un caso real y autorizado en cuanto exista el primero. Un testimonio no se
+inventa: nuestras reglas de marca y la normativa de consumo lo prohíben.
 
 **Email 3 · insight (día 4)**
 Asuntos: «El tiempo se compra con confianza» · «Una idea sobre la agenda» · «Para quien lo organiza todo»
@@ -241,7 +244,20 @@ actividad. Cada tramo se mide antes de lanzar el siguiente.
 Comentarios con la palabra clave · DMs entregados · guías descargadas · solicitudes ·
 solicitudes aprobadas · altas de pago · cobrado frente a los 20.000 € · llamadas 1 a 1.
 
-## 16. Bloqueantes antes de las 09:00
+## 16. Tareas de captación para el Alchemist (Instagram)
+
+El Alchemist ya responde en Instagram. Se le añaden estas tareas, en este orden:
+
+1. Detectar el comentario con la palabra «LLAVE» y responder en público: «Te la envío ahora por mensaje.»
+2. Enviar el DM de la sección 7 con la guía y el enlace a `/solicitar`.
+3. Responder preguntas de precio solo con el canon (sección 1). Los 99 € se llaman «el precio de esta temporada» y llegan hasta el 31 de diciembre.
+4. Etiquetar en GHL: `ig-llave`, `guia-enviada`, `solicitud-iniciada`.
+5. Pasar a una persona toda conversación sobre Master Key, Wisdom Key, partners o eventos.
+6. Evitar fechas de eventos, números de plazas y promesas de horas hasta que estén medidas.
+7. Mantener el tono: frases cortas, calma, sin exclamaciones ni emojis.
+8. A las 48 horas de la guía sin solicitud, enviar un recordatorio con una sola frase y el enlace.
+
+## 17. Bloqueantes antes de las 09:00
 
 1. **Dónde se cobra hoy.** Esta app no se despliega en secretkey.vip. Hace falta un checkout
    activo para los 99 €.
