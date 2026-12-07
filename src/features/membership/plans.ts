@@ -62,7 +62,7 @@ export const PLANS: readonly Plan[] = [
     slug: 'member_master_key',
     name: 'Master Key',
     annualAmount: 250000,
-    monthlyAmount: 39000,
+    monthlyAmount: 22000,
     llavecitasRate: 5,
     features: [
       'Todo lo de Secret Key',
@@ -75,6 +75,7 @@ export const PLANS: readonly Plan[] = [
     slug: 'member_wisdom_key',
     name: 'Wisdom Key',
     annualAmount: 430000,
+    monthlyAmount: 39000,
     llavecitasRate: null,
     features: ['Todo lo de Master Key', 'La capa alta de dos SKWR al año', 'Seguimiento personal durante doce meses'],
   },

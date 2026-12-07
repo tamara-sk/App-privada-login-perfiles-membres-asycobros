@@ -10,8 +10,8 @@ memoria de GHL y de Chati, y para el código (`src/features/membership/plans.ts`
 | ---------- | ----------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Key        | 0 €                                                                           | Entrada al ecosistema y a la app. Precio público en experiencias                                                                                               |
 | Secret Key | 99 €/año para quien entra antes del 1 ene 2027. Después, 220 €/año o 20 €/mes | Precio de miembro en experiencias y SK Store, Llavecitas a ritmo 2×, Secret Circle de su chapter                                                               |
-| Master Key | 2.500 €/año o 390 €/mes                                                       | Todo lo de Secret Key, una experiencia de capa alta en un SKWR (Miami, Bali u otro), dos experiencias de un día en el chapter que elija, Llavecitas a ritmo 5× |
-| Wisdom Key | 4.300 €/año                                                                   | Todo lo de Master Key, la capa alta de dos SKWR al año, seguimiento personal durante doce meses                                                                |
+| Master Key | 2.500 €/año o 220 €/mes                                                       | Todo lo de Secret Key, una experiencia de capa alta en un SKWR (Miami, Bali u otro), dos experiencias de un día en el chapter que elija, Llavecitas a ritmo 5× |
+| Wisdom Key | 4.300 €/año o 390 €/mes                                                                | Todo lo de Master Key, la capa alta de dos SKWR al año, seguimiento personal durante doce meses                                                                |
 
 - Los 99 € son la promoción de fin de año de Secret Key. El último día es el 31 dic 2026 (hora de Madrid). En enero de 2027 el precio sube a 220 €/año. Se comunica como el precio de esta temporada.
 - Anual es la opción que se recomienda; el mensual existe para quien lo prefiera.

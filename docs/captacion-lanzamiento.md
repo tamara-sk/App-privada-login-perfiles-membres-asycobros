@@ -16,8 +16,8 @@ lo cuenta su autor. Sirve de inspiración de método. No es un dato nuestro ni u
 | ---------- | ------------------------------------------------------------ | --------------------------------------------- |
 | Key        | 0 €                                                          | Entrada al ecosistema y a la app              |
 | Secret Key | 99 € hasta el 31 dic 2026. Desde el 1 ene: 220 €/año o 20 €/mes | Primer paso de pago. Es la puerta de captación |
-| Master Key | 2.500 €/año o 390 €/mes                                      | Conversación 1 a 1                            |
-| Wisdom Key | 4.300 €/año                                                  | Conversación 1 a 1                            |
+| Master Key | 2.500 €/año o 220 €/mes                                      | Conversación 1 a 1                            |
+| Wisdom Key | 4.300 €/año o 390 €/mes                                      | Conversación 1 a 1                            |
 
 Los 99 € se llaman «el precio de esta temporada». Sin cuenta atrás, sin número de plazas.
 Entrada: «Solicitar acceso» (tres preguntas), aprobación, pago desde dentro.
