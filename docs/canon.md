@@ -83,9 +83,10 @@ Agente de IA adicional: 150 €/mes. SK Guest Journey (agente para anfitriones) 
 
 | Fecha                                      | Experiencia                               | Chapter |
 | ------------------------------------------ | ----------------------------------------- | ------- |
-| 9–16 dic 2026                              | The Radiance                              | Bali    |
-| 29–31 ene 2027 (Full Circle: 28 ene–1 feb) | Miami Magic · Conscious Investments       | Miami   |
-| 10 mar 2027                                | The Radiance, segunda edición, tras Nyepi | Bali    |
+| 1–7 mar 2027                               | The Radiance (antes de Nyepi)             | Bali    |
+| Abril 2027 (días por confirmar)            | Miami Magic · Conscious Investments       | Miami   |
+
+- La edición de The Radiance de diciembre de 2026 queda cancelada. Las fechas de enero de Miami Magic quedan sustituidas por abril de 2027 (decisión de Tamara, 12 dic 2026).
 
 - Quedadas del Secret Circle en Madrid: sin fecha pública.
 - The Radiance: 1.900 € y 2.500 € la capa alta, alojamiento incluido. Miami Magic y Full Circle: precio por confirmar.

@@ -19,8 +19,8 @@ CONFIRMADO viene del canon. Lo NO CONFIRMADO espera un dato de Tamara.
 
 | Fecha                                      | Experiencia                         | Chapter |
 | ------------------------------------------ | ----------------------------------- | ------- |
-| 29–31 ene 2027 (Full Circle: 28 ene–1 feb) | Miami Magic · Conscious Investments | Miami   |
-| 10 mar 2027                                | The Radiance, segunda edición       | Bali    |
+| 1–7 mar 2027                               | The Radiance (antes de Nyepi)       | Bali    |
+| Abril 2027 (días por confirmar)            | Miami Magic · Conscious Investments | Miami   |
 
 ### PROPUESTA: estructura mínima para 2027
 
@@ -31,15 +31,15 @@ experiencia de uno o dos días 150–390 €, y el SKWR cuando el chapter lo pid
 | --------------------- | ---------------------------------------------- | -------------------------------------------- | ------------------------------------------- |
 | Mediterranean Alchemy | Quedada mensual del Círculo                    | Una jornada por estación en un Trusted Place | NO CONFIRMADO                               |
 | Madrid Hub            | Quedadas del Secret Circle (sin fecha pública) | Una jornada por trimestre                    | NO CONFIRMADO                               |
-| Bali Connection       | Encuentro de Clauers en la isla                | Ritual de un día durante la estancia         | The Radiance, segunda edición (10 mar 2027) |
-| Miami Magic           | Encuentro previo al SKWR                       | Jornada de Full Circle                       | Miami Magic (29–31 ene 2027)                |
+| Bali Connection       | Encuentro de Clauers en la isla                | Ritual de un día durante la estancia         | The Radiance (1–7 mar 2027) |
+| Miami Magic           | Encuentro previo al SKWR                       | Jornada de Full Circle                       | Miami Magic (abril 2027)                |
 
 Para cerrar cada experiencia faltan cinco datos: nombre, chapter, fechas, precio público
 y capa alta. El board los decide en sesión.
 
 ### Cobertura de derechos de membresía (cuenta del CFO)
 
-- **Master Key** incluye una capa alta de SKWR al año. 2027 ya tiene dos SKWR (Miami Magic y The Radiance 2).
+- **Master Key** incluye una capa alta de SKWR al año. 2027 ya tiene dos SKWR (Miami Magic y The Radiance, 1–7 mar).
 - **Wisdom Key** incluye la capa alta de **dos** SKWR al año. Con esos dos, el cupo queda cubierto en el primer trimestre.
 - Un tercer SKWR en el segundo semestre de 2027 le da a Master Key y a Wisdom Key una segunda oportunidad de reservar. PROPUESTA: Mediterráneo u otro chapter.
 
@@ -113,7 +113,7 @@ Escalera comercial (CRO): Secret Circle local → Secret Key → experiencias de
 | Plan de sponsors por SKWR                   | 9           | 9        | 8     | 8      | 8      | 8           | 8,3   |
 | Gala de Sigils 2027                         | 8           | 6        | 10    | 6      | 6      | 10          | 7,7   |
 
-La gala queda para el segundo trimestre de decisión, cuando el SKWR de Miami y The Radiance 2 estén en marcha.
+La gala queda para el segundo trimestre de decisión, cuando el SKWR de Miami y The Radiance estén en marcha.
 Las puntuaciones son juicio del board, no datos medidos.
 
 ## 7. Decisiones para la sesión
