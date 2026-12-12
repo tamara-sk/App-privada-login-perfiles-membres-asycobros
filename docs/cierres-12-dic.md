@@ -25,13 +25,7 @@ Todo lo que aún no está confirmado se cuenta como «próximamente» y no lleva
 
 ## Mensajes (ES), listos para copiar
 
-**Apertura a un contacto que ya conoce Secret Key**
-
-> Hola [nombre]. Esta semana abrimos las últimas entradas al Círculo de Secret Key con el precio de temporada, que sube el 1 de enero. Pensé en ti. ¿Te cuento en dos líneas cómo funciona?
-
-**Respuesta a «sí, cuéntame»**
-
-> Secret Key devuelve horas: reservas, experiencias y personas afines en Mediterráneo, Madrid, Bali y Miami, con una sola llave. Te dejo el dosier y un vídeo de un minuto. ¿Te va bien una llamada de 15 minutos mañana a las [hora] o a las [hora]?
+**Apertura:** se usa el orden de `docs/mensajes-de-invitacion.md` (quién escribe, qué es Secret Key, por qué existimos, qué es una llave, invitación). Ningún mensaje abre con una oferta.
 
 **Seguimiento a las 24 horas**
 
