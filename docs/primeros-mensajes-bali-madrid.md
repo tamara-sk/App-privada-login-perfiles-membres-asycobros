@@ -53,4 +53,35 @@ Los estudios de Bali escriben y leen en inglés. Los borradores originales estab
 
 ## Segundo mensaje (solo si responden)
 
-Aquí sí entran el SK Ads, las condiciones y el calendario Discovery Call (franjas de 30 minutos). Se redacta con cada persona, tomando como base la plantilla 2 del documento «Plantillas de captación Secret Key».
+Decisión de Tamara: quien responde recibe más información, los términos y condiciones, y la sección de membresía. Desde ahí descarga la app y entra. Este mensaje no habla de SK Ads ni propone llamadas.
+
+### ES
+
+> Qué alegría, {nombre}. Te cuento cómo funciona.
+>
+> **Más información:** {enlace al dosier o a la página de partners}.
+>
+> **Términos y condiciones:** {enlace a los términos}. Están a la vista para que los leas con calma.
+>
+> **Membresía:** en la sección de membresía eliges cómo entrar y qué incluye cada llave. Está dentro de la app: {enlace de descarga}. La descargas, entras y sigues los pasos. Si algo se atasca, escríbeme y lo resolvemos juntos.
+>
+> Un abrazo, {nombre}
+
+### EN
+
+> So glad to hear from you, {name}. Here is how it works.
+>
+> **More information:** {link to the dossier or partners page}.
+>
+> **Terms and conditions:** {link to the terms}. They are there in full for you to read at your own pace.
+>
+> **Membership:** in the membership section you choose how to join and what each key includes. It lives inside the app: {download link}. You download it, step in and follow the steps. If anything gets stuck, write to me and we will sort it out together.
+>
+> Warmly, {name}
+
+### Para completar antes de usarlo
+
+- Enlace de descarga de la app (App Store y Google Play, o el enlace único que prefieras).
+- Enlace a los términos: `secretkey.vip/terminos`.
+- Enlace al dosier de Partners o a la página de partners, cuando esté maquetado.
+- Los precios y las condiciones por tier se leen dentro de la sección de membresía de la app, no en el mensaje.
