@@ -22,7 +22,7 @@ Every negation-led sentence gets rewritten into the affirmative.
 | Instead of | Write |
 | --- | --- |
 | "We don't waste your time" | "We hand your time back" |
-| "Not a luxury club" | "A membership measured in hours returned" |
+| "Not a luxury club" | "Access measured in hours returned" |
 | "Nobody remembers the errand" | "The evening is what stays" |
 | "No hidden fees" | "One price, everything included" |
 | "Don't miss out" | "The door is open this week" |
@@ -36,28 +36,37 @@ affirmative phrasing that says the same thing.
 
 ## What Secret Key is
 
-A **time optimization and extraordinary access ecosystem**.
+Canon 1.9 (18 December 2026), with Tamara's editorial guidance of 19 December.
 
-Every piece of copy reinforces that. The north star is minutes saved and minutes enjoyed —
-time returned to members, and what those hours become.
+Secret Key es un ecosistema internacional para vivir local estés donde estés. Quienes conocen cada lugar te recomiendan dónde ir, qué hacer y a quién conocer. Ahorras horas de búsqueda y puedes llevarte a casa algo de lo que descubriste.
+
+Lead with “Vive local, estés donde estés” / “Live local, wherever you are”. “Más tiempo para ser humanos” is secondary. Tri Hita Karana inspires the relationship with yourself, people and place. Show one real situation. Keep the person's own words in mind, answer the question first and offer one concrete next step. Check that the recommendation or offer exists. Read aloud. Drop generic praise, invented familiarity, em dashes and formulaic contrasts. Use el Círculo / the Circle.
+
+- **Never** "miembros"/"members" or "comunidad"/"community". Say el Círculo / the Circle, quienes
+  forman el Círculo, personas afines. Only exception: the job title "community manager".
+- **SAK, Secret Acts of Kindness:** acts of kindness that give back to people, nature and animals.
+  Never "second life".
+- **SKWR, SK Wellness Resets:** one thing, the gatherings Secret Key hosts in each Chapter, guided
+  by top facilitators.
+- Retired: luxury, exclusive as appeal, curated, club, Inner Circle, "like a local", startup language.
 
 ## Tone
 
 Calm. Confident. Understated. Short sentences. Warm, generous, human.
 
-Luxury here sounds like restraint, never volume. Write the way you would speak to someone
+Elegance here sounds like restraint, never volume. Write the way you would speak to someone
 you respect and have known for years: direct, unhurried, generous with the useful part.
 
 Avoid: hype, urgency theatre, exclamation marks, buzzwords, hard-sell CTAs, apologising.
 
 ## Principles behind the words
 
-1. Time is the ultimate luxury
+1. Time matters
 2. Access beats ownership
 3. Simplicity scales
 4. Trust compounds
 5. Experiences create memories
-6. Community creates leverage
+6. People in the Circle share firsthand recommendations
 
 ## Quick test before anything ships
 

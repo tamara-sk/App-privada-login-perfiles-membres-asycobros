@@ -12,7 +12,7 @@ the reader's head.
 | Instead of | Write |
 | --- | --- |
 | "We don't waste your time" | "We hand your time back" |
-| "Not a luxury club" | "A membership measured in hours returned" |
+| "Not a luxury club" | "Access measured in hours returned" |
 | "Nobody remembers the errand" | "The evening is what stays" |
 | "No season codes" | "One long life. Buy once, wear for years" |
 | "We do not sell your data" | "Your data is yours" |
@@ -21,9 +21,7 @@ Watch for: `not`, `never`, `nobody`, `no …`, `don't`, `cannot`, `refuse`, `wit
 Each one is a prompt to rewrite, in marketing copy and legal pages alike — precision in a
 privacy policy is kept by choosing affirmative phrasing, not by dropping the rule.
 
-**3. Positioning.** Secret Key is a **time optimization and extraordinary access
-ecosystem**. Every piece of copy should reinforce that. The north star is minutes saved
-and minutes enjoyed — time returned, and what it becomes.
+**3. Positioning.** See `docs/brand-voice.md` for Canon 1.9 and the 19 December guidance. Live local, wherever you are. A firsthand recommendation saves time and brings people closer to a place.
 
 **4. Tone.** Calm, confident, understated. Short sentences. Warm, generous, human. Never
 loud, never salesy, never apologetic.
@@ -38,7 +36,7 @@ access or strengthening relationships. Anything else is out.
 3. Simplicity scales
 4. Trust compounds
 5. Experiences create memories
-6. Community creates leverage
+6. The Circle creates leverage
 
 ## Payments — Redsys, and that is what the code does
 
