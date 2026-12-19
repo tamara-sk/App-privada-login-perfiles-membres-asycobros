@@ -21,13 +21,7 @@ Watch for: `not`, `never`, `nobody`, `no …`, `don't`, `cannot`, `refuse`, `wit
 Each one is a prompt to rewrite, in marketing copy and legal pages alike — precision in a
 privacy policy is kept by choosing affirmative phrasing, not by dropping the rule.
 
-**3. Positioning.** Secret Key is a **time optimization and extraordinary access
-ecosystem**. Every piece of copy should reinforce that. The north star is minutes saved
-and minutes enjoyed — time returned, and what it becomes.
-
-**5. Canon 1.8 (26 Nov 2026) prevails.** Official description, "lo local al mundo y el mundo a
-ti", never "miembros" or "comunidad" (say el Círculo), SAK and SKWR definitions: see
-`docs/brand-voice.md` and https://app.notion.com/p/424f97a6895381cfbd2cf14174e93cf9.
+**3. Positioning.** See `docs/brand-voice.md` for Canon 1.9 and the 19 December guidance. Live local, wherever you are. A firsthand recommendation saves time and brings people closer to a place.
 
 **4. Tone.** Calm, confident, understated. Short sentences. Warm, generous, human. Never
 loud, never salesy, never apologetic.
