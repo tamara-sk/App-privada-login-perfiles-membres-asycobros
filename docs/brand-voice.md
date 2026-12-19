@@ -36,32 +36,18 @@ affirmative phrasing that says the same thing.
 
 ## What Secret Key is
 
-A **time optimization and extraordinary access ecosystem**.
+Canon 1.9 (18 December 2026), with Tamara's editorial guidance of 19 December.
 
-Every piece of copy reinforces that. The north star is minutes saved and minutes enjoyed —
-time returned to the Circle, and what those hours become.
+Secret Key es un ecosistema internacional para vivir local estés donde estés. Quienes conocen cada lugar te recomiendan dónde ir, qué hacer y a quién conocer. Ahorras horas de búsqueda y puedes llevarte a casa algo de lo que descubriste.
 
-## Canon 1.8 · 26 Nov 2026 · prevails over everything earlier
+Lead with “Vive local, estés donde estés” / “Live local, wherever you are”. “Más tiempo para ser humanos” is secondary. Tri Hita Karana inspires the relationship with yourself, people and place. Show one real situation. Keep the person's own words in mind, answer the question first and offer one concrete next step. Check that the recommendation or offer exists. Read aloud. Drop generic praise, invented familiarity, em dashes and formulaic contrasts. Use el Círculo / the Circle.
 
-Source: https://app.notion.com/p/424f97a6895381cfbd2cf14174e93cf9
-
-- **Official description (ES):** Secret Key nació con la misión de llevar lo local al mundo y el
-  mundo a ti, y hacer del descubrimiento una forma de volver a ti, conectar con otras personas y
-  cuidar los lugares que te inspiran. Es un universo de alta frecuencia que puedes vivir desde casa
-  o al otro lado del mundo. Inspirado en la filosofía balinesa Tri Hita Karana, une bienestar,
-  conexión humana y cuidado del lugar. Todo empieza con las recomendaciones de quienes conocen cada
-  lugar de primera mano y continúa en experiencias presenciales y online, para que lo que nace en
-  un lugar llegue más lejos y descubrir el mundo también te acerque a ti.
-- **Cover line:** Lo local al mundo, y el mundo a ti · The local to the world, and the world to you.
-- **Close for video and ads:** Lleva lo local al mundo y el mundo a tu casa.
-- **Claim:** Vive local, estés donde estés · Live local, wherever you are.
 - **Never** "miembros"/"members" or "comunidad"/"community". Say el Círculo / the Circle, quienes
   forman el Círculo, personas afines. Only exception: the job title "community manager".
 - **SAK, Secret Acts of Kindness:** acts of kindness that give back to people, nature and animals.
   Never "second life".
 - **SKWR, SK Wellness Resets:** one thing, the gatherings Secret Key hosts in each Chapter, guided
   by top facilitators.
-- **Access is by vibration:** a high frequency of vibration, wellbeing and fulfilment across the Circle.
 - Retired: luxury, exclusive as appeal, curated, club, Inner Circle, "like a local", startup language.
 
 ## Tone
@@ -75,12 +61,12 @@ Avoid: hype, urgency theatre, exclamation marks, buzzwords, hard-sell CTAs, apol
 
 ## Principles behind the words
 
-1. Time is the ultimate luxury
+1. Time matters
 2. Access beats ownership
 3. Simplicity scales
 4. Trust compounds
 5. Experiences create memories
-6. The Circle creates leverage
+6. People in the Circle share firsthand recommendations
 
 ## Quick test before anything ships
 
