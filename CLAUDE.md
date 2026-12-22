@@ -26,6 +26,12 @@ privacy policy is kept by choosing affirmative phrasing, not by dropping the rul
 **4. Tone.** Calm, confident, understated. Short sentences. Warm, generous, human. Never
 loud, never salesy, never apologetic.
 
+## Commercial protocol
+
+`docs/commercial-protocol.md` complements Canon 1.9 and governs all outreach and sales work.
+Read it before drafting any. Every external communication needs Tamara's express approval
+first, shown with its full content, recipients and attachments.
+
 ## Product principles
 
 Every feature earns its place by saving time, creating a meaningful experience, increasing
